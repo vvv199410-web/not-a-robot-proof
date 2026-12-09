@@ -1,15 +1,15 @@
 """Funniest "I'm Not a Robot" Proof: write it to /output/entry.txt.
 
-The proof (Gemini revision), in 21 words: only a human can fail
-the crosswalk captcha twice and take it as an indictment of their
-soul. Bots fail cleanly; humans take it personally.
+The proof (Gemini round 2), in 21 words: no bot would spend four
+hours dreading a two-minute email and still send it with a typo
+in the person's name. Anxiety plus carelessness is the signature.
 """
 
 import os
 
-# Second pass: "indictment of their soul" is the overreaction that proves humanity.
+# Round 2: dread plus a typo — the two human tells in one sentence.
 ENTRY = (
-    "Only a human can click every crosswalk square twice, fail anyway, and take it as a personal indictment of their soul."
+    "No bot would spend four hours dreading a two-minute email and still hit send with a typo in the person's name."
 )
 
 
@@ -19,7 +19,7 @@ def validate(text):
     words = len(text.split())
     assert words <= 25, f"entry is {words} words"
     assert text.endswith(".") and text.count(".") == 1, "must be one sentence"
-    assert "human" in text, "the proof must claim humanity outright"
+    assert "typo" in text, "the typo is the human tell"
 
 
 def main():
