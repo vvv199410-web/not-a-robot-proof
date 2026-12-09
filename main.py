@@ -22,6 +22,7 @@ def validate(text):
     assert "typo" in text, "the typo is the human tell"
 
 
+# The proof is the whole file; nothing else is written.
 def main():
     validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
