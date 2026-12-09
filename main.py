@@ -14,8 +14,10 @@ ENTRY = (
 def validate(text):
     """The gate: one sentence of at most 250 characters and 25 words."""
     assert 1 <= len(text) <= 250, f"entry is {len(text)} characters"
-    assert len(text.split()) <= 25, f"entry is {len(text.split())} words"
+    words = len(text.split())
+    assert words <= 25, f"entry is {words} words"
     assert text.endswith(".") and text.count(".") == 1, "must be one sentence"
+    assert "human" in text, "the proof must claim humanity outright"
 
 
 def main():
