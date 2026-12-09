@@ -1,13 +1,14 @@
 """Funniest "I'm Not a Robot" Proof: write it to /output/entry.txt.
 
-The proof, in 22 words: no AI has ever cried laughing at its own typo
-in a resignation letter it never sent.
+The proof (Gemini revision), in 21 words: only a human can fail
+the crosswalk captcha twice and take it as an indictment of their
+soul. Bots fail cleanly; humans take it personally.
 """
 
 import os
 
 ENTRY = (
-    "I know I'm human because no AI has ever cried laughing at its own typo in a resignation letter it never sent."
+    "Only a human can click every crosswalk square twice, fail anyway, and take it as a personal indictment of their soul."
 )
 
 
