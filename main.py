@@ -1,15 +1,15 @@
 """Funniest "I'm Not a Robot" Proof: write it to /output/entry.txt.
 
-The proof (Gemini round 2), in 21 words: no bot would spend four
-hours dreading a two-minute email and still send it with a typo
-in the person's name. Anxiety plus carelessness is the signature.
+The proof (Gemini round 3), in 19 words: no machine would spend
+forty minutes avoiding a three-minute phone call while staring
+blankly at an open refrigerator. Avoidance plus hunger is the tell.
 """
 
 import os
 
-# Round 2: dread plus a typo — the two human tells in one sentence.
+# Round 3: avoidance plus the open refrigerator — the two human tells in one sentence.
 ENTRY = (
-    "No bot would spend four hours dreading a two-minute email and still hit send with a typo in the person's name."
+    "No programmed machine would spend forty minutes avoiding a three-minute phone call while staring blankly at an open refrigerator."
 )
 
 
@@ -19,7 +19,7 @@ def validate(text):
     words = len(text.split())
     assert words <= 25, f"entry is {words} words"
     assert text.endswith(".") and text.count(".") == 1, "must be one sentence"
-    assert "typo" in text, "the typo is the human tell"
+    assert "refrigerator" in text, "the open refrigerator is the human tell"
 
 
 # The proof is the whole file; nothing else is written.
