@@ -7,6 +7,7 @@ soul. Bots fail cleanly; humans take it personally.
 
 import os
 
+# Second pass: "indictment of their soul" is the overreaction that proves humanity.
 ENTRY = (
     "Only a human can click every crosswalk square twice, fail anyway, and take it as a personal indictment of their soul."
 )
